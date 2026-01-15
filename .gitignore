@@ -1,6 +1,10 @@
 # data folder
-data/
 
+catboost_info/
+data/
+save_model/
+*.npy
+*.pth
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
